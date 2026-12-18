@@ -78,4 +78,4 @@ st.pyplot(fig)
 
 # Thông tin người tạo ở cuối trang
 st.divider()
-st.caption("Thực hiện bởi: Phạm Bảo Trang - MSSV: 92")
+st.caption("Thực hiện bởi: Phạm Bảo Trang - MSSV: 051308010892")
